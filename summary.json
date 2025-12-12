@@ -1,0 +1,34 @@
+{
+  "network_flow": {
+    "problem": "Network Flow - Hospital Resource Allocation",
+    "complexity": "O(VE\u00b2)",
+    "sizes_tested": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      75,
+      100,
+      150
+    ],
+    "avg_time_range": "0.000180s - 0.181857s"
+  },
+  "course_scheduling": {
+    "problem": "Course Scheduling (NP-Complete)",
+    "complexity": "O(V\u00b2) for both heuristics",
+    "sizes_tested": [
+      20,
+      40,
+      60,
+      80,
+      100,
+      150,
+      200,
+      300,
+      400
+    ],
+    "greedy_avg_time_range": "0.000013s - 0.001385s",
+    "dsatur_avg_time_range": "0.000050s - 0.203555s"
+  }
+}
